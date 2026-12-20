@@ -12,6 +12,7 @@ int main() {
     
     int answer = max(max(x2,x1)-min(x2,x1),max(y2,y1)-min(y2,y1));
     answer = answer * answer;
+    
     cout << answer << "\n";
 
     
