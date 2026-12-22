@@ -9,9 +9,9 @@ int main() {
 
     int swaps = 0;
     cin >> swaps;
-    vector<int> shells = {1,2,3};
+    vector<int> shells = {0,1,2,3};
 
-    int guess_a,guess_b,guess_c = 0;
+    int guess_a = 0,guess_b = 0,guess_c = 0;
 
 
     for (int i = 0; i < swaps; i++) {
